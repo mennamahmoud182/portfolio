@@ -1,0 +1,123 @@
+/* @keyframes header-animation{
+    
+    0%{
+
+    }
+    25%{
+        content: "Developer|"; 
+    }
+    50%{
+        content: "designer|";
+    }
+    100%{
+        content: "lary danial|";
+    }
+} */
+
+
+header .header-content h2::after{
+    content: "  |";
+    animation-name: header-animation ;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes header-animation {
+    
+    10% {content: "D|";}
+    24% {content: "De|";}
+    27% {content: "Dev|";}
+    30% {content: "Deve|";}
+    32% {content: "Devel|";}
+    34% {content: "Develo|";}
+    36% {content: "Develop|";}
+    38% {content: "Developm|";}
+    40% {content: "Developme|";}
+    42% {content: "Developmen|";}
+    44% {content: "Development|";}
+    46% {content: "Development|";}
+    48% {content: "Developmen|";}
+    50% {content: "Developme|";}
+    52% {content: "Develop|";}
+    54% {content: "Develo|";}
+    56% {content: "Devel|";}
+    58% {content: "Deve|";}
+    60% {content: "Dev|";}
+    62% {content: "De|";}
+    64% {content: "Des|";}
+    66% {content: "Desi|";}
+    68% {content: "Desig|";}
+    70% {content: "Design|";}
+    72% {content: "Designe|";}
+    74% {content: "Designer|";}
+    76% {content: "Designer|";}
+    78% {content: "La|";}
+    80% {content: " Lar|";}
+    82% {content: " Larr|";}
+    84% {content: "Larry|";}
+    86% {content: "Larry |";}
+    88% {content: "Larry D|";}
+    90% {content: " Larry Dan|";}
+    92% {content: "  Larry Dani|";}
+    94% {content: "Larry Danie|";}
+    96% {content: " Larry Daniel|";}
+    98% {content: " Larry Daniels|";}
+    100% {content: " Larry Daniels|";}
+    
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+/* @keyframes header-animation {
+    from { content: "|"; }
+    to { content: "Design|"; }
+  
+    3% { content: "D|"; }
+    5% { content: "De|"; }
+    7% { content: "Dev|"; }
+    10% { content: "Deve|"; }
+    13% { content: "Devel|"; }
+    15% { content: "Develo|"; }
+    17% { content: "Develop|"; }
+    20% { content: "Developm|"; }
+    24% { content: "Developme|"; }
+    25% { content: "Developmen|"; }
+    27% { content: "Development |"; }
+    30% { content: "Development|"; }
+    32% { content: "Developmen|"; }
+    35% { content: "Developme|"; }
+    37% { content: "Develop|"; }
+    40% { content: "Develo|"; }
+    42% { content: "Dev|"; }
+    45% { content: "De|"; }
+    47% { content: "|"; }
+    50% { content: "Del|"; }
+    52% { content: "Des|"; }
+    55% { content: "Desi|"; }
+    57% { content: "Desig|"; }
+    60% { content: "Design|"; } 
+    62% {content: "Designer|";}
+65% {content: "Designer|"}
+67% {content: "Designer|"}
+70% {content: "Design|"}
+75% {content: "Desiel|"}
+77% {content: "Desi|"}
+80% {content: "Des|"}
+82% {content: "Del|"}
+85% {content: "Dev|"}
+87% {content: "Deve|"}
+90% {content: "Devel|"}
+92% {content: "Develo|"}
+95% {content: "Develop|"}
+97% {content: "Develope|"}
+100% {content: "Developer|"}
+  } */

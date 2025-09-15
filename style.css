@@ -1,0 +1,570 @@
+html{
+    scroll-padding-top:56px;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* /////////////////////////////////////////////////////////////start header//////////////////////////////////////////////////////////////////////////////////// */
+
+header{
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(bg-183.jpg);
+    background-position: center;
+    background-size:cover ;
+    background-repeat:no-repeat ;
+    
+
+}
+header h1{
+    font-size: 50px;
+    line-height: 55px;
+    font-family: sans-serif;
+    margin-bottom: 5px;
+}
+header p{
+    font-size: 50px;
+    line-height: 72px;
+}
+
+header p::after{
+    content: "";
+    animation: header-animation 6s infinite;
+}
+
+ header i{
+    width: 25px;
+    height: 25px;
+     border-radius: 50%;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid transparent;
+} 
+/* /////////////////////////////////////////////////////////////end header//////////////////////////////////////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////nav//////////////////////////////////////////////////////////////////////////////////// */
+/* .navbar-nav {
+    --bs-nav-link-padding-x: 0;
+    --bs-nav-link-padding-y: 0.5rem;
+    --bs-nav-link-font-weight: ;
+    --bs-nav-link-color: var(--bs-navbar-color);
+    --bs-nav-link-hover-color: white;
+} */
+ .navbar-toggler-icon {
+    
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: middle;
+    background-image: url(https://www.clipartmax.com/png/full/36-365828_navbar-toggle-icon-menu-hamburger-png-white.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+}
+.navbar-toggler {
+    padding: var(--bs-navbar-toggler-padding-y) var(--bs-navbar-toggler-padding-x);
+    font-size: var(--bs-navbar-toggler-font-size);
+    line-height: 1;
+     color: #373b3e; 
+    background-color: transparent;
+    border: 0px solid transparent;
+    border-radius: var(--bs-navbar-toggler-border-radius);
+    transition: var(--bs-navbar-toggler-transition);
+}
+
+.nav-link{
+    position: relative;
+   
+}
+.nav-link::after{
+    content: "";
+    position: absolute;
+    background-color:white;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    transition: .5s;
+    
+}
+.nav-link.active::after{
+    width: 100%;
+}
+ 
+
+
+.nav-item a{
+    color:black;
+} 
+.navbar-toggler:focus {
+    text-decoration: none;
+    outline: 0;
+     box-shadow: 0 0 0 transparent; 
+}
+
+@media screen and (max-width:991px){
+    .navbar-nav{
+        background-color: white;
+        text-align: center;
+    }
+    .nav-item a{
+        color:black;
+    }
+    .nav-link.active::after{
+        width: fit-content;
+       
+    }
+}
+/* /////////////////////////////////////////////////////////////end nav//////////////////////////////////////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////about//////////////////////////////////////////////////////////////////////////////////// */
+.about{
+    min-height: 100vh;
+}
+
+
+  .my-img{
+    margin-left: 80px;
+
+
+} 
+
+.img-wrapper{
+
+background-color:wheat;
+background-image: radial-gradient(#ffff 6px, transparent 6px);
+background-size:10px 10px ; 
+
+} 
+ 
+.img-wrapper img{
+    position: relative;
+    bottom: 30px;
+    right: 50px;
+
+}
+.space{
+    display: flex;
+    justify-content: space-between;
+   
+    
+}
+button{
+    padding: 4px 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.btnn .btn1{
+    background-color: black;
+    color: white;
+    transition: .5s;
+
+}
+.btnn .btn1:hover{
+    background-color: white;
+    color: black;
+    transform: scale(1.01);
+    overflow: hidden;
+}
+.btnn .btn2{
+    background-color: white;
+    transition: .5s;
+
+}
+
+.btnn .btn2:hover{
+    background-color: black;
+    color: white;
+    transform: scale(1.01);
+   
+}
+/* /////////////////////////////////////////////////////////////end about//////////////////////////////////////////////////////////////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////services//////////////////////////////////////////////////////////////////////////////////// */
+ 
+.services{
+    background-color: #f7f7f7;
+    min-height: 100vh;
+}
+.services h1{
+    background-color:wheat;
+background-image: radial-gradient(#f7f7f7 6px, transparent 6px);
+background-size:10px 10px ; 
+width: fit-content;
+margin: auto;
+
+
+}  
+.first i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+   font-size: 30px;
+    border: 8px solid transparent;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+   margin: auto;
+   transition: 0.5s;
+   background-color: #f4f4f4;
+}
+.first:hover i{
+    color: white;
+    background-color: black;
+}
+
+
+/* /////////////////////////////////////////////////////////////end services//////////////////////////////////////////////////////////////////////////////////// */
+
+ 
+
+/*///////////////////////////////////////////////////////////////////// startworks//////////////////////////////////////////////////////////////////////////////////////*/
+ .works{
+   
+ }
+
+ .works h1{
+    background-color:wheat;
+background-image: radial-gradient(#fff 6px, transparent 6px);
+background-size:10px 10px ; 
+width: fit-content;
+margin: auto;
+
+
+}  
+.nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:40px ;
+}
+.nav-link{
+    font-weight: bold;
+    color: black;
+} 
+ .works .nav-pills .nav-link.active{
+    background-color: transparent;
+    color: black;
+} 
+.nav-link::after {
+    content: "";
+    position: absolute;
+    background-color:black;
+    bottom: 0;
+    left: 0;
+    width:0;
+    height: 2px;
+    transition: .5s;
+}
+
+
+.nav {
+    --bs-nav-link-padding-x: 1rem;
+    --bs-nav-link-padding-y: 0.5rem;
+    --bs-nav-link-font-weight: ;
+    --bs-nav-link-color: var(--bs-link-color);
+    --bs-nav-link-hover-color:black;
+    --bs-nav-link-disabled-color: var(--bs-secondary-color);
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+/* /////////////////////////////////////////////////////////////////////// */
+.works .img-rap{
+    position: relative;
+}
+.works .img-rap .layer{
+    position: absolute;
+    background-color: transparent;
+    top: 5px;
+    bottom: 5px;
+    left: 5px;
+    right: 5px;
+    transition: .4s;
+
+}
+.works .img-rap:hover .layer{
+background-color: white;
+
+} 
+.layer p{
+    position: absolute;
+    left: 38%;
+    top: 35%;
+    transform: translate(-50,-50);
+    color: transparent;
+    font-weight: bold;
+}
+ .works .img-rap:hover .layer p{
+    color: black;
+    }  
+    .layer .icons{
+        position: absolute;
+        left: 41%;
+        top: 45%;
+        transform: translate(-50,-50);
+        color: transparent;
+    }
+    .works .img-rap:hover .layer i{
+        color: white;
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .icons i:hover{
+        background-color: red !important;
+        cursor: pointer;
+       }  
+    
+    /* .icons i:hover{
+        background-color: red;
+        color: black;
+        border: 1px solid black;
+        cursor: pointer;
+        
+    }  */
+    /* .picture .ii i:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+        cursor: pointer;
+        } */
+    /*.layer .icons i:hover{
+        color: aqua;
+    }*/
+
+    /* .works .img-rap:hover .layer i{
+        color: #eee;
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+       .layer .icons i:hover{
+        background-color: #fff !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+        cursor: pointer;
+       } */
+
+
+
+
+
+/*///////////////////////////////////////////////////////////////////// end tworks//////////////////////////////////////////////////////////////////////////////////////*/
+
+/*/////////////////////////////////////////////////////////////////////start clients//////////////////////////////////////////////////////////////////////////////////////*/
+ .clients{
+   
+    background-color: #f7f7f7; 
+   
+ }
+ 
+
+ 
+ .clients h1{
+    background-color:wheat;
+background-image: radial-gradient(#f7f7f7 6px, transparent 6px);
+background-size:10px 10px ; 
+width: fit-content;
+margin: auto;
+}  
+.clients img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    
+   
+}
+.carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #869791;
+}
+.icon1{
+    text-align: center;
+}
+/*/////////////////////////////////////////////////////////////////////endclients//////////////////////////////////////////////////////////////////////////////////////*/
+
+
+/*//////////////////////////////////////////////////////////////start team/////////////////////////////////////////////////////////////////////////////// */
+.team{
+    min-height: 100vh;
+    background-color: #f7f7f7; 
+}
+.team h1{
+    background-color:wheat;
+background-image: radial-gradient(#f7f7f7 6px, transparent 6px);
+background-size:10px 10px ; 
+width: fit-content;
+margin: auto;
+}  
+.card{
+    border-radius: unset;
+}
+.card-body{
+    background-color: #5b5b5b;
+}
+
+.img-img img{
+    border-radius: unset;
+   
+    transition: .7s ease;
+}
+.img-img:hover img{
+        transform: scale(1.1);
+        
+}
+.picture{
+    position: relative;
+    border-radius: unset;
+}
+.layer2{
+    background-color: transparent;
+     position: absolute;
+     left: 10px;
+     right: 10px;
+     top: 10px;
+     bottom: 10px;
+     transition: .5s ease;
+     transform:rotateY(180deg);
+}
+.card:hover .layer2{
+    background-color: white;
+    transform:rotateY(0deg);
+}
+.picture .ii {
+    position: absolute;
+    left:18%;
+    top: 45%;
+    transform: translate(-50,-50);
+    color: red;
+    display: flex;
+    
+}
+.picture i{
+    color: transparent;
+    
+}
+.card:hover .picture i{
+    color: white;
+    font-size: 27px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+.picture .ii i:hover{
+background-color: white;
+color: black;
+border: 1px solid black;
+cursor: pointer;
+}
+
+
+@media screen and (max-width:991px){
+    .picture .ii {
+        position: absolute;
+        left:25%;
+        top: 45%;
+        transform: translate(-50,-50);
+        color: red;
+        display: flex;
+        
+    }
+
+}
+/*/////////////////////////////////////////////////////////////////////end team//////////////////////////////////////////////////////////////////////////////////////*/
+.contact{
+    min-height: 100vh;
+}
+.contact h1{
+background-color:wheat;
+background-image: radial-gradient(white 6px, transparent 6px);
+background-size:10px 10px ; 
+width: fit-content;
+margin: auto;
+} 
+.contact1 i{
+    color: black;
+    font-size: 40px;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    transition: .5s;
+}
+.contact1:hover i{
+    background-color: black;
+    color: white;
+}
+.fill input{
+    padding: 10px;
+    margin: 10px;
+    border: 0;
+    border-radius: 5px;
+    width:100%;
+    background-color: #f4f4f4;
+
+}
+
+.contact textarea {
+    height: 160px;
+    background-color: #f4f4f4;
+    max-width: 100%;
+    border-radius: 5px;
+} 
+
+ .contact .inputt{
+    display: flex;
+ }
+ .contact .inputt input{
+    width: 47%;
+ } 
+.fill button{
+    padding: 10px 40px;
+    background-color: black;
+    color: white;
+    transition: .5s ease;
+}
+.fill button:hover{
+    background-color: white;
+    color: black;
+}
+@media screen and  (max-width:991px){
+    .contact .inputt{
+        display: block;
+       
+    }
+    .contact .inputt input{
+       width: 100%;
+    }
+}
+
+
+
+
+
